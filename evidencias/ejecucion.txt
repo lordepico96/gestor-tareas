@@ -1,0 +1,74 @@
+=== GESTOR DE TAREAS ===
+
+Colección inicial:
+┌─────────┬────┬───────────────────────┬───────────────┐
+│ (index) │ id │ titulo                │ estado        │
+├─────────┼────┼───────────────────────┼───────────────┤
+│ 0       │ 1  │ 'Estudiar JavaScript' │ 'pendiente'   │
+│ 1       │ 2  │ 'Practicar Git'       │ 'en_progreso' │
+│ 2       │ 3  │ 'Instalar Node.js'    │ 'completada'  │
+└─────────┴────┴───────────────────────┴───────────────┘
+
+Tres tareas agregadas:
+┌─────────┬────┬───────────────────────┬───────────────┐
+│ (index) │ id │ titulo                │ estado        │
+├─────────┼────┼───────────────────────┼───────────────┤
+│ 0       │ 1  │ 'Estudiar JavaScript' │ 'pendiente'   │
+│ 1       │ 2  │ 'Practicar Git'       │ 'en_progreso' │
+│ 2       │ 3  │ 'Instalar Node.js'    │ 'completada'  │
+│ 3       │ 4  │ 'Crear repositorio'   │ 'pendiente'   │
+│ 4       │ 5  │ 'Preparar exposición' │ 'pendiente'   │
+│ 5       │ 6  │ 'Ejecutar pruebas'    │ 'pendiente'   │
+└─────────┴────┴───────────────────────┴───────────────┘
+
+Buscar ID 2: { id: 2, titulo: 'Practicar Git', estado: 'en_progreso' }
+
+Estado actualizado: { id: 2, titulo: 'Practicar Git', estado: 'completada' }
+
+Tareas pendientes:
+┌─────────┬────┬───────────────────────┬─────────────┐
+│ (index) │ id │ titulo                │ estado      │
+├─────────┼────┼───────────────────────┼─────────────┤
+│ 0       │ 1  │ 'Estudiar JavaScript' │ 'pendiente' │
+│ 1       │ 4  │ 'Crear repositorio'   │ 'pendiente' │
+│ 2       │ 5  │ 'Preparar exposición' │ 'pendiente' │
+│ 3       │ 6  │ 'Ejecutar pruebas'    │ 'pendiente' │
+└─────────┴────┴───────────────────────┴─────────────┘
+
+Resumen: { pendiente: 4, en_progreso: 0, completada: 2 }
+¿Hay pendientes? true
+¿Todas completadas? false
+
+Orden alfabético:
+┌─────────┬────┬───────────────────────┬──────────────┐
+│ (index) │ id │ titulo                │ estado       │
+├─────────┼────┼───────────────────────┼──────────────┤
+│ 0       │ 4  │ 'Crear repositorio'   │ 'pendiente'  │
+│ 1       │ 6  │ 'Ejecutar pruebas'    │ 'pendiente'  │
+│ 2       │ 1  │ 'Estudiar JavaScript' │ 'pendiente'  │
+│ 3       │ 3  │ 'Instalar Node.js'    │ 'completada' │
+│ 4       │ 2  │ 'Practicar Git'       │ 'completada' │
+│ 5       │ 5  │ 'Preparar exposición' │ 'pendiente'  │
+└─────────┴────┴───────────────────────┴──────────────┘
+
+Títulos: [
+  'Estudiar JavaScript',
+  'Practicar Git',
+  'Instalar Node.js',
+  'Crear repositorio',
+  'Preparar exposición',
+  'Ejecutar pruebas'
+]
+
+Después de eliminar ID 3:
+┌─────────┬────┬───────────────────────┬──────────────┐
+│ (index) │ id │ titulo                │ estado       │
+├─────────┼────┼───────────────────────┼──────────────┤
+│ 0       │ 1  │ 'Estudiar JavaScript' │ 'pendiente'  │
+│ 1       │ 2  │ 'Practicar Git'       │ 'completada' │
+│ 2       │ 4  │ 'Crear repositorio'   │ 'pendiente'  │
+│ 3       │ 5  │ 'Preparar exposición' │ 'pendiente'  │
+│ 4       │ 6  │ 'Ejecutar pruebas'    │ 'pendiente'  │
+└─────────┴────┴───────────────────────┴──────────────┘
+Validación: El título es obligatorio
+Validación: Estado inválido

@@ -1,0 +1,1 @@
+{"name":"gestor-tareas","version":"1.0.0","description":"Mini proyecto JavaScript módulo II","type":"module","scripts":{"start":"node src/main.js","test":"node --test"},"engines":{"node":">=20"}}

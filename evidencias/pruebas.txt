@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: CP-01: agregar título válido
+ok 1 - CP-01: agregar título válido
+  ---
+  duration_ms: 2.678431
+  type: 'test'
+  ...
+# Subtest: CP-02: rechazar espacios
+ok 2 - CP-02: rechazar espacios
+  ---
+  duration_ms: 0.940955
+  type: 'test'
+  ...
+# Subtest: CP-03: listar vacío
+ok 3 - CP-03: listar vacío
+  ---
+  duration_ms: 0.24412
+  type: 'test'
+  ...
+# Subtest: CP-04: buscar inexistente
+ok 4 - CP-04: buscar inexistente
+  ---
+  duration_ms: 0.343822
+  type: 'test'
+  ...
+# Subtest: CP-05: actualizar sin mutar
+ok 5 - CP-05: actualizar sin mutar
+  ---
+  duration_ms: 0.548719
+  type: 'test'
+  ...
+# Subtest: CP-06: estado inválido
+ok 6 - CP-06: estado inválido
+  ---
+  duration_ms: 0.208161
+  type: 'test'
+  ...
+# Subtest: CP-07: eliminar
+ok 7 - CP-07: eliminar
+  ---
+  duration_ms: 0.426921
+  type: 'test'
+  ...
+# Subtest: CP-08: filtrar pendientes
+ok 8 - CP-08: filtrar pendientes
+  ---
+  duration_ms: 0.295942
+  type: 'test'
+  ...
+# Subtest: CP-09: resumen
+ok 9 - CP-09: resumen
+  ---
+  duration_ms: 0.59386
+  type: 'test'
+  ...
+# Subtest: CP-10: hay pendientes
+ok 10 - CP-10: hay pendientes
+  ---
+  duration_ms: 0.53406
+  type: 'test'
+  ...
+# Subtest: CP-11: every vacío
+ok 11 - CP-11: every vacío
+  ---
+  duration_ms: 0.421111
+  type: 'test'
+  ...
+# Subtest: CP-12: ordenar sin mutar
+ok 12 - CP-12: ordenar sin mutar
+  ---
+  duration_ms: 10.944194
+  type: 'test'
+  ...
+# Subtest: CP-13: títulos
+ok 13 - CP-13: títulos
+  ---
+  duration_ms: 0.529639
+  type: 'test'
+  ...
+# Subtest: Extra: buscar existente
+ok 14 - Extra: buscar existente
+  ---
+  duration_ms: 0.277725
+  type: 'test'
+  ...
+# Subtest: Extra: actualizar inexistente
+ok 15 - Extra: actualizar inexistente
+  ---
+  duration_ms: 0.212264
+  type: 'test'
+  ...
+# Subtest: Extra: eliminar inexistente devuelve copia
+ok 16 - Extra: eliminar inexistente devuelve copia
+  ---
+  duration_ms: 0.38417
+  type: 'test'
+  ...
+# Subtest: Extra: filtro inválido
+ok 17 - Extra: filtro inválido
+  ---
+  duration_ms: 0.190013
+  type: 'test'
+  ...
+# Subtest: Extra: resumen vacío
+ok 18 - Extra: resumen vacío
+  ---
+  duration_ms: 0.154718
+  type: 'test'
+  ...
+# Subtest: Extra: todas completadas
+ok 19 - Extra: todas completadas
+  ---
+  duration_ms: 0.467132
+  type: 'test'
+  ...
+# Subtest: Extra: sin pendientes
+ok 20 - Extra: sin pendientes
+  ---
+  duration_ms: 0.14222
+  type: 'test'
+  ...
+# Subtest: Extra: listar devuelve copia
+ok 21 - Extra: listar devuelve copia
+  ---
+  duration_ms: 0.115291
+  type: 'test'
+  ...
+# Subtest: Extra: título no textual
+ok 22 - Extra: título no textual
+  ---
+  duration_ms: 0.153771
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 183.798382
